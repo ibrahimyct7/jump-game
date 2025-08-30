@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Forest Jump Runner</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="ui">
+      <div class="title">Forest Jump Runner</div>
+      <div class="hint">
+        Hold ◀ or ▶ to charge a direction, then press SPACE to jump.<br/>
+        Touching a <b>ghost</b>, <b>lava</b> or <b>spikes</b> = Game Over.
+      </div>
+    </div>
+    <canvas id="game"></canvas>
+
+    <div id="gameover" class="hidden">
+      <div class="panel">
+        <div class="over-title">Game Over</div>
+        <div class="score-line">Distance: <span id="scoreVal">0</span> m</div>
+        <button id="restart">Restart</button>
+      </div>
+    </div>
+
+    <script src="main.js"></script>
+  </body>
+</html>
